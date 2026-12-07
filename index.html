@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus News - Magazine étudiant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <h1>Campus ITA</h1>
+        <p>Le magazine qui informe et inspire les étudiants.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#rubriques">Rubriques</a></li>
+                <li><a href="article.html">Articles</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Présentation -->
+    <main>
+        <section class="presentation">
+            <h2>Bienvenue sur Campus ITA</h2>
+            <p>
+                Découvrez les actualités universitaires, des conseils
+                pratiques et les événements de la vie étudiante.
+            </p>
+        </section>
+
+        <!-- Rubriques -->
+        <section id="rubriques">
+            <h2>Nos activités</h2>
+            <ul class="rubriques">
+                <li><a href="#actualites">Actualités</a></li>
+                <li><a href="#conseils">Conseils</a></li>
+                <li><a href="#vie-etudiante">Vie étudiante</a></li>
+            </ul>
+        </section>
+
+        <!-- Articles -->
+        <section class="articles">
+            <h2>Nos derniers articles</h2>
+
+            <div class="conteneur-cartes">
+
+                <article class="carte" id="actualites">
+                    <img src="image 1.jpeg"
+                         alt="Étudiants dans une université">
+                    <h3>La rentrée universitaire</h3>
+                    <time datetime="2026-12-01">1 décembre 2026</time>
+                    <p>Découvrez les informations essentielles
+                       pour réussir votre rentrée.</p>
+                    <a href="article.html#article1">Lire la suite</a>
+                </article>
+
+                <article class="carte" id="conseils">
+                    <img src="image 2.jpeg"
+                         alt="Étudiant travaillant sur ses cours">
+                    <h3>Comment réussir ses examens ?</h3>
+                    <time datetime="2026-12-02">2 décembre 2026</time>
+                    <p>Les meilleures méthodes pour préparer
+                       efficacement vos examens.</p>
+                    <a href="article.html#article2">Lire la suite</a>
+                </article>
+
+                <article class="carte" id="vie-etudiante">
+                    <img src="image 3.jpeg"
+                         alt="Étudiants en groupe de travail">
+                    <h3>La vie sur le campus</h3>
+                    <time datetime="2026-12-03">3 décembre 2026</time>
+                    <p>Explorez les activités et les opportunités
+                       offertes aux étudiants.</p>
+                    <a href="article.html#article3">Lire la suite</a>
+                </article>
+
+                <article class="carte">
+                    <img src="image 4.jpeg"
+                         alt="Ordinateur utilisé pour les études">
+                    <h3>Le numérique dans les études</h3>
+                    <time datetime="2026-12-04">4 décembre 2026</time>
+                    <p>Comment les outils numériques facilitent
+                       l'apprentissage.</p>
+                    <a href="article.html#article4">Lire la suite</a>
+                </article>
+
+                <article class="carte">
+                    <img src="image 5.jpeg"
+                         alt="Bâtiments universitaires">
+                    <h3>Les événements étudiants</h3>
+                    <time datetime="2026-12-05">5 décembre 2026</time>
+                    <p>Les événements à ne pas manquer
+                       dans votre université.</p>
+                    <a href="article.html#article5">Lire la suite</a>
+                </article>
+
+                <article class="carte">
+                    <img src="image 6.jpeg"
+                         alt="Étudiants pratiquant du sport">
+                    <h3>Le sport à l'université</h3>
+                    <time datetime="2026-12-06">6 décembre 2026</time>
+                    <p>Pourquoi le sport est important
+                       pour l'équilibre étudiant.</p>
+                    <a href="article.html#article6">Lire la suite</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="newsletter">
+            <h2>Inscrivez-vous à notre newsletter</h2>
+            <p>Recevez nos nouveaux articles par e-mail.</p>
+
+            <form action="traitement-newsletter.php" method="post">
+
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom"
+                       placeholder="Votre nom" required>
+
+                <label for="email">E-mail :</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Votre adresse e-mail" required>
+
+                <button type="submit">S'inscrire</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>Contact : contact@campusita.example</p>
+        <p>&copy; 2026 Campus ITA - Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
